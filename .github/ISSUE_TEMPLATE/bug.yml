@@ -24,9 +24,8 @@ body:
     attributes:
       label: Details from Cratesense
       description: >-
-        In Cratesense, open the Status tab, then "Report a problem". "Report on GitHub" has already copied
-        the details if you came from there: paste them here. Your home folder is written as ~ in them;
-        the name of a drive your library is on is included.
-      render: text
+        "Report on GitHub" in Cratesense (Status tab, then "Report a problem") fills this in as a table,
+        and copies it too: paste it here if the field is empty. Your home folder is written as ~ in the
+        details; the name of a drive your library is on is included.
     validations:
       required: true
